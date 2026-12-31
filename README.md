@@ -33,6 +33,10 @@ Official website for **Maa Bastrein Electrical Solutions** (*Dharua Electrical W
 └── README.md
 ```
 
-## Contact
+## Contact & Social
 - **Phone / WhatsApp:** [+91 78558 01655](tel:+917855801655)
+- **Email:** [dharuaelectrical750@gmail.com](mailto:dharuaelectrical750@gmail.com)
+- **Instagram:** [@maabastreinelectricalsolutions](https://www.instagram.com/maabastreinelectricalsolutions?cnvx=MnFib3ptdDY2eDk0)
+- **Facebook:** [Maa Bastrein Electrical Solutions](https://www.facebook.com/share/1ALjuvFCFZ/)
+- **LinkedIn:** [Bikram Dharua](https://www.linkedin.com/in/bikram-dharua-2884053a0?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **Location:** AT/ Siletpara, Patnagarh, Odisha
